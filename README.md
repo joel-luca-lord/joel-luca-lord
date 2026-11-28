@@ -1,4 +1,12 @@
-## Hi there 👋
+### Hi, I'm Joel 👋
+
+Data analyst | Developing engineering skills and mindset
+
+- 📊 Passionate about data and the story it tells
+- 🐍 Currently working on something interesting in Python
+- 🖥️ I write my own code: AI is a partner, not my replacement
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/joel-luca-lord)
 
 <!--
 **joel-luca-lord/joel-luca-lord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
